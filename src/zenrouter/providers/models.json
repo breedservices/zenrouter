@@ -1,0 +1,97 @@
+{
+  "qwen": {
+    "provider": "freeai",
+    "supports_tokens": true,
+    "models": [
+      "qwen7b",
+      "qwen3-8b",
+      "qwen-coder",
+      "qwen3-coder",
+      {"id": "qwen-2.5-coder-32b", "provider": "cloudflare", "supports_tokens": false},
+      {"id": "qwq-32b", "provider": "cloudflare", "supports_tokens": false},
+      {"id": "Qwen/Qwen3-235B-A22B", "provider": "telnyx", "supports_tokens": true}
+    ]
+  },
+  "deepseek": {
+    "provider": "freeai",
+    "supports_tokens": true,
+    "models": [
+      "deepseek-r1-7b",
+      {"id": "deepseek-distill-qwen-32b", "provider": "cloudflare", "supports_tokens": false}
+    ]
+  },
+  "mistral": {
+    "provider": "freeai",
+    "supports_tokens": true,
+    "models": [
+      "mistral",
+      {"id": "mistral-small-3.1-24b", "provider": "cloudflare", "supports_tokens": false}
+    ]
+  },
+  "llama": {
+    "provider": "cloudflare",
+    "supports_tokens": false,
+    "models": [
+      "llama-3.1-8b",
+      {"id": "meta-llama/Meta-Llama-3.1-8B-Instruct", "provider": "telnyx", "supports_tokens": true},
+      {"id": "meta-llama/Llama-3.3-70B-Instruct", "provider": "telnyx", "supports_tokens": true},
+      {"id": "meta-llama/Meta-Llama-3.1-70B-Instruct", "provider": "telnyx", "supports_tokens": true}
+    ]
+  },
+  "gpt": {
+    "provider": "cloudflare",
+    "supports_tokens": false,
+    "models": [
+      "gpt-oss-20b"
+    ]
+  },
+  "kimi": {
+    "provider": "telnyx",
+    "supports_tokens": true,
+    "models": [
+      "moonshotai/Kimi-K2.6",
+      "moonshotai/Kimi-K2.6-long",
+      "moonshotai/Kimi-K2.5",
+      "moonshotai/Kimi-K3"
+    ]
+  },
+  "minimax": {
+    "provider": "telnyx",
+    "supports_tokens": true,
+    "models": [
+      "MiniMaxAI/MiniMax-M2.7",
+      "MiniMaxAI/MiniMax-M3-MXFP8"
+    ]
+  },
+  "glm": {
+    "provider": "cloudflare",
+    "supports_tokens": false,
+    "models": [
+      "glm-4.7-flash",
+      {"id": "zai-org/GLM-5.1-FP8", "provider": "telnyx", "supports_tokens": true},
+      {"id": "zai-org/GLM-5.2", "provider": "telnyx", "supports_tokens": true}
+    ]
+  },
+  "deepai": {
+    "provider": "deepai",
+    "supports_tokens": false,
+    "models": [
+      "standard",
+      "online",
+      "gemma-4",
+      "gemini-2.5-flash-lite",
+      "deepseek-v3.2"
+    ]
+  },
+  "google": {
+    "provider": "deepai",
+    "supports_tokens": false,
+    "models": [
+      "gemini-2.5-flash-lite",
+      "gemma-4",
+      {"id": "gemma-4-26b-a4b-it", "provider": "cloudflare", "supports_tokens": false},
+      {"id": "gemma-7b-it-lora", "provider": "cloudflare", "supports_tokens": false},
+      {"id": "google/gemma-2b-it", "provider": "telnyx", "supports_tokens": true}
+    ]
+  }
+}

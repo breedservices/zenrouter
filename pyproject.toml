@@ -1,0 +1,38 @@
+[project]
+name = "zenrouter"
+version = "0.1.0"
+description = "zenrouter - a Python CLI library"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "typer>=0.12",
+    "rich>=13",
+    "wreq>=0.12",
+]
+authors = [{ name = "zenrouter" }]
+
+[project.scripts]
+zenrouter = "zenrouter.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+exclude = ["wreq-python", ".venv", "dist", "uv.lock", ".python-version", ".git"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zenrouter"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.8",
+]
+
+[tool.ruff]
+target-version = "py313"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
